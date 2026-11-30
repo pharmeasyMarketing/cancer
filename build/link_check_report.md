@@ -1,12 +1,12 @@
 # Link check report
 
-Crawled 2026-11-29 by build/check_links.py: 988 unique links, 916 OK, 46 dead, 26 unverified.
+Crawled 2026-11-30 by build/check_links.py: 988 unique links, 917 OK, 45 dead, 26 unverified.
 
 - **Dead** (404/410): removed at build time (words kept; sidebar links and brand chips dropped).
 - **Unverified**: the site blocked the checker or errored. Link kept.
 - **Canonical swaps**: the linked page names a different canonical URL on the same site that works, so the page links the canonical.
 
-## Dead links (46)
+## Dead links (45)
 
 ### Planned hub page, not built yet (37)
 
@@ -57,12 +57,11 @@ Crawled 2026-11-29 by build/check_links.py: 988 unique links, 916 OK, 46 dead, 2
 | 1 | 404 | /online-medicine-order/23860 | /cancer/, /cancer/treatment/ |
 | 2 | 404 | /online-medicine-order/25715 | /cancer/, /cancer/treatment/ |
 
-### PharmEasy page (2)
+### PharmEasy page (1)
 
 | # | Status | URL | Found on |
 |---|---|---|---|
 | 1 | 404 | /blog/uncover-the-link-between-obesity-and-cancer-risk/ | /cancer/prevention/ |
-| 2 | 404 | /molecules/pertuzumab-trastuzumab-3994853 | assets/data/drug-more.json |
 
 ### External source (5)
 

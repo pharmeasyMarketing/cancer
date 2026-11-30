@@ -459,7 +459,7 @@
   "canonical": "https://data.gov.in",
   "last_failed": {
    "status": 0,
-   "at": "2026-11-29T08:04:36"
+   "at": "2026-11-30T09:06:34"
   }
  },
  "https://epi.grants.cancer.gov/wcrf-aicr-score/": {
@@ -2145,7 +2145,7 @@
  "https://pharmeasy.in/molecules/4128388": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:44",
+  "checked": "2026-11-30T09:15:43",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2155,7 +2155,7 @@
  "https://pharmeasy.in/molecules/4175362": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:46",
+  "checked": "2026-11-30T09:15:45",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2165,7 +2165,7 @@
  "https://pharmeasy.in/molecules/abemaciclib-3995141": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:03:55",
+  "checked": "2026-11-30T09:05:54",
   "found_on": [
    "/cancer/"
   ],
@@ -2174,7 +2174,7 @@
  "https://pharmeasy.in/molecules/abiraterone-7120": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:03:57",
+  "checked": "2026-11-30T09:05:54",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2184,7 +2184,7 @@
  "https://pharmeasy.in/molecules/abiraterone-acetate-491688": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:47",
+  "checked": "2026-11-30T09:15:46",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2193,7 +2193,7 @@
  "https://pharmeasy.in/molecules/acalabrutinib-4005376": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:49",
+  "checked": "2026-11-30T09:15:48",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2202,7 +2202,7 @@
  "https://pharmeasy.in/molecules/ado-trastuzumab-emtansine-489426": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:50",
+  "checked": "2026-11-30T09:15:50",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2211,7 +2211,7 @@
  "https://pharmeasy.in/molecules/afatinib-4277": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:03:58",
+  "checked": "2026-11-30T09:05:56",
   "found_on": [
    "/cancer/"
   ],
@@ -2220,7 +2220,7 @@
  "https://pharmeasy.in/molecules/alectinib-4005363": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:52",
+  "checked": "2026-11-30T09:15:51",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2229,7 +2229,7 @@
  "https://pharmeasy.in/molecules/alemtuzumab-3441469": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:54",
+  "checked": "2026-11-30T09:15:52",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2238,7 +2238,7 @@
  "https://pharmeasy.in/molecules/allopurinol-53": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:56",
+  "checked": "2026-11-30T09:13:55",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -2248,7 +2248,7 @@
  "https://pharmeasy.in/molecules/alpelisib-4005296": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:55",
+  "checked": "2026-11-30T09:15:54",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2257,7 +2257,7 @@
  "https://pharmeasy.in/molecules/altretamine-897": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:57",
+  "checked": "2026-11-30T09:15:56",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2266,7 +2266,7 @@
  "https://pharmeasy.in/molecules/amifostine-1848": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:58",
+  "checked": "2026-11-30T09:15:57",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2275,7 +2275,7 @@
  "https://pharmeasy.in/molecules/anastrozole-16": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:00",
+  "checked": "2026-11-30T09:05:57",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2285,7 +2285,7 @@
  "https://pharmeasy.in/molecules/apalutamide-4023149": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:01",
+  "checked": "2026-11-30T09:15:59",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2294,7 +2294,7 @@
  "https://pharmeasy.in/molecules/aprepitant-8470": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:01",
+  "checked": "2026-11-30T09:05:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -2304,7 +2304,7 @@
  "https://pharmeasy.in/molecules/atezolizumab-3994795": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:03",
+  "checked": "2026-11-30T09:06:00",
   "found_on": [
    "/cancer/"
   ],
@@ -2313,7 +2313,7 @@
  "https://pharmeasy.in/molecules/avelumab-3994839": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:01",
+  "checked": "2026-11-30T09:16:00",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2322,7 +2322,7 @@
  "https://pharmeasy.in/molecules/axitinib-1537": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:03",
+  "checked": "2026-11-30T09:16:01",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2331,7 +2331,7 @@
  "https://pharmeasy.in/molecules/azacitidine-1354": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:04",
+  "checked": "2026-11-30T09:06:02",
   "found_on": [
    "/cancer/"
   ],
@@ -2340,7 +2340,7 @@
  "https://pharmeasy.in/molecules/bendamustine-7070": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:06",
+  "checked": "2026-11-30T09:06:04",
   "found_on": [
    "/cancer/"
   ],
@@ -2349,7 +2349,7 @@
  "https://pharmeasy.in/molecules/bevacizumab-7876": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:07",
+  "checked": "2026-11-30T09:06:05",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2360,7 +2360,7 @@
  "https://pharmeasy.in/molecules/bicalutamide-804": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:09",
+  "checked": "2026-11-30T09:06:07",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2370,7 +2370,7 @@
  "https://pharmeasy.in/molecules/bleomycin-734": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:59",
+  "checked": "2026-11-30T09:14:56",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -2379,7 +2379,7 @@
  "https://pharmeasy.in/molecules/bortezomib-694": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:11",
+  "checked": "2026-11-30T09:06:08",
   "found_on": [
    "/cancer/"
   ],
@@ -2388,7 +2388,7 @@
  "https://pharmeasy.in/molecules/bosutinib-3523241": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:05",
+  "checked": "2026-11-30T09:16:04",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2397,7 +2397,7 @@
  "https://pharmeasy.in/molecules/brentuximab-vedotin-4828141": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:06",
+  "checked": "2026-11-30T09:16:04",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2406,7 +2406,7 @@
  "https://pharmeasy.in/molecules/brigatinib-4798213": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:08",
+  "checked": "2026-11-30T09:16:06",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2415,7 +2415,7 @@
  "https://pharmeasy.in/molecules/buserelin-743": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:09",
+  "checked": "2026-11-30T09:16:07",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2424,7 +2424,7 @@
  "https://pharmeasy.in/molecules/busulfan-4562": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:12",
+  "checked": "2026-11-30T09:06:10",
   "found_on": [
    "/cancer/"
   ],
@@ -2433,7 +2433,7 @@
  "https://pharmeasy.in/molecules/cabazitaxel-641": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:13",
+  "checked": "2026-11-30T09:06:10",
   "found_on": [
    "/cancer/"
   ],
@@ -2442,7 +2442,7 @@
  "https://pharmeasy.in/molecules/cabozantinib-3623827": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:15",
+  "checked": "2026-11-30T09:06:13",
   "found_on": [
    "/cancer/"
   ],
@@ -2451,7 +2451,7 @@
  "https://pharmeasy.in/molecules/calcium-carbonate-10489": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:22",
+  "checked": "2026-11-30T09:13:41",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -2460,7 +2460,7 @@
  "https://pharmeasy.in/molecules/calcium-folinate-86": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:58",
+  "checked": "2026-11-30T09:13:56",
   "found_on": [
    "/cancer/treatment/",
    "assets/data/drug-more.json"
@@ -2470,7 +2470,7 @@
  "https://pharmeasy.in/molecules/capecitabine-496": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:16",
+  "checked": "2026-11-30T09:06:14",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2481,7 +2481,7 @@
  "https://pharmeasy.in/molecules/capecitabine-cyclophosphamide-4836221": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:00",
+  "checked": "2026-11-30T09:14:58",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -2490,7 +2490,7 @@
  "https://pharmeasy.in/molecules/capmatinib-4836240": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:10",
+  "checked": "2026-11-30T09:16:09",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2499,7 +2499,7 @@
  "https://pharmeasy.in/molecules/carboplatin-935": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:18",
+  "checked": "2026-11-30T09:06:15",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2511,7 +2511,7 @@
  "https://pharmeasy.in/molecules/carfilzomib-5875": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:19",
+  "checked": "2026-11-30T09:06:17",
   "found_on": [
    "/cancer/"
   ],
@@ -2520,7 +2520,7 @@
  "https://pharmeasy.in/molecules/carmustine-4818115": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:11",
+  "checked": "2026-11-30T09:16:11",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2529,7 +2529,7 @@
  "https://pharmeasy.in/molecules/ceritinib-11961": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:14",
+  "checked": "2026-11-30T09:16:12",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2538,7 +2538,7 @@
  "https://pharmeasy.in/molecules/cetuximab-7360": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:21",
+  "checked": "2026-11-30T09:06:18",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2548,7 +2548,7 @@
  "https://pharmeasy.in/molecules/chlorambucil-1034": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:22",
+  "checked": "2026-11-30T09:06:20",
   "found_on": [
    "/cancer/"
   ],
@@ -2557,7 +2557,7 @@
  "https://pharmeasy.in/molecules/cisplatin-76": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:24",
+  "checked": "2026-11-30T09:06:21",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2569,7 +2569,7 @@
  "https://pharmeasy.in/molecules/cladribine-256": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:15",
+  "checked": "2026-11-30T09:16:14",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2578,7 +2578,7 @@
  "https://pharmeasy.in/molecules/crizotinib-6357": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:16",
+  "checked": "2026-11-30T09:16:15",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2587,7 +2587,7 @@
  "https://pharmeasy.in/molecules/cyclophosphamide-7050": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:25",
+  "checked": "2026-11-30T09:06:23",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2598,7 +2598,7 @@
  "https://pharmeasy.in/molecules/cyproheptadine-7032": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:25",
+  "checked": "2026-11-30T09:13:43",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -2607,7 +2607,7 @@
  "https://pharmeasy.in/molecules/cyproterone-475663": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:18",
+  "checked": "2026-11-30T09:16:17",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2616,7 +2616,7 @@
  "https://pharmeasy.in/molecules/cytarabine-1317": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:27",
+  "checked": "2026-11-30T09:06:25",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2627,7 +2627,7 @@
  "https://pharmeasy.in/molecules/dabrafenib-4836243": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:19",
+  "checked": "2026-11-30T09:16:18",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2636,7 +2636,7 @@
  "https://pharmeasy.in/molecules/dacarbazine-491983": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:29",
+  "checked": "2026-11-30T09:06:26",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -2646,7 +2646,7 @@
  "https://pharmeasy.in/molecules/dacomitinib-3995162": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:21",
+  "checked": "2026-11-30T09:16:19",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2655,7 +2655,7 @@
  "https://pharmeasy.in/molecules/daratumumab-528226": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:30",
+  "checked": "2026-11-30T09:06:28",
   "found_on": [
    "/cancer/"
   ],
@@ -2664,7 +2664,7 @@
  "https://pharmeasy.in/molecules/darbepoetin-alfa-7959": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:32",
+  "checked": "2026-11-30T09:06:29",
   "found_on": [
    "/cancer/"
   ],
@@ -2673,7 +2673,7 @@
  "https://pharmeasy.in/molecules/dasatinib-3440925": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:33",
+  "checked": "2026-11-30T09:06:30",
   "found_on": [
    "/cancer/"
   ],
@@ -2682,7 +2682,7 @@
  "https://pharmeasy.in/molecules/daunorubicin-187": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:34",
+  "checked": "2026-11-30T09:06:32",
   "found_on": [
    "/cancer/"
   ],
@@ -2691,7 +2691,7 @@
  "https://pharmeasy.in/molecules/decitabine-492857": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:36",
+  "checked": "2026-11-30T09:06:34",
   "found_on": [
    "/cancer/"
   ],
@@ -2700,7 +2700,7 @@
  "https://pharmeasy.in/molecules/degarelix-12068": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:22",
+  "checked": "2026-11-30T09:16:21",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2709,7 +2709,7 @@
  "https://pharmeasy.in/molecules/denosumab-9": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:37",
+  "checked": "2026-11-30T09:06:35",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2719,7 +2719,7 @@
  "https://pharmeasy.in/molecules/dexamethasone-7137": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:59",
+  "checked": "2026-11-30T09:13:57",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -2729,7 +2729,7 @@
  "https://pharmeasy.in/molecules/docetaxel-281": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:39",
+  "checked": "2026-11-30T09:06:36",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2740,7 +2740,7 @@
  "https://pharmeasy.in/molecules/doxorubicin-7116": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:40",
+  "checked": "2026-11-30T09:06:38",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2751,7 +2751,7 @@
  "https://pharmeasy.in/molecules/durvalumab-4345242": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:42",
+  "checked": "2026-11-30T09:06:40",
   "found_on": [
    "/cancer/"
   ],
@@ -2760,7 +2760,7 @@
  "https://pharmeasy.in/molecules/enzalutamide-2068": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:44",
+  "checked": "2026-11-30T09:06:41",
   "found_on": [
    "/cancer/"
   ],
@@ -2769,7 +2769,7 @@
  "https://pharmeasy.in/molecules/epirubicin-7209": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:45",
+  "checked": "2026-11-30T09:06:43",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2780,7 +2780,7 @@
  "https://pharmeasy.in/molecules/epirubicin-methylparaben-13267": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:24",
+  "checked": "2026-11-30T09:16:22",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2789,7 +2789,7 @@
  "https://pharmeasy.in/molecules/erlotinib-596": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:46",
+  "checked": "2026-11-30T09:06:44",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2799,7 +2799,7 @@
  "https://pharmeasy.in/molecules/erythropoietin-544": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:25",
+  "checked": "2026-11-30T09:16:24",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2808,7 +2808,7 @@
  "https://pharmeasy.in/molecules/estramustine-7217": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:28",
+  "checked": "2026-11-30T09:16:26",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2817,7 +2817,7 @@
  "https://pharmeasy.in/molecules/etoposide-1560": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:48",
+  "checked": "2026-11-30T09:06:46",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2828,7 +2828,7 @@
  "https://pharmeasy.in/molecules/everolimus-7016": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:49",
+  "checked": "2026-11-30T09:06:47",
   "found_on": [
    "/cancer/"
   ],
@@ -2837,7 +2837,7 @@
  "https://pharmeasy.in/molecules/exemestane-2673": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:51",
+  "checked": "2026-11-30T09:06:48",
   "found_on": [
    "/cancer/"
   ],
@@ -2846,7 +2846,7 @@
  "https://pharmeasy.in/molecules/ferrous-ascorbate-675": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:25",
+  "checked": "2026-11-30T09:13:44",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -2855,7 +2855,7 @@
  "https://pharmeasy.in/molecules/filgrastim-6897": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:52",
+  "checked": "2026-11-30T09:06:50",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2866,7 +2866,7 @@
  "https://pharmeasy.in/molecules/fludarabine-1597": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:54",
+  "checked": "2026-11-30T09:06:51",
   "found_on": [
    "/cancer/"
   ],
@@ -2875,7 +2875,7 @@
  "https://pharmeasy.in/molecules/fluorouracil-1742": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:55",
+  "checked": "2026-11-30T09:06:53",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2886,7 +2886,7 @@
  "https://pharmeasy.in/molecules/flutamide-3130": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:28",
+  "checked": "2026-11-30T09:16:27",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2895,7 +2895,7 @@
  "https://pharmeasy.in/molecules/folic-acid-10494": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:27",
+  "checked": "2026-11-30T09:13:45",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -2904,7 +2904,7 @@
  "https://pharmeasy.in/molecules/fosaprepitant-1700": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:30",
+  "checked": "2026-11-30T09:16:29",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2913,7 +2913,7 @@
  "https://pharmeasy.in/molecules/fosfestrol-6953": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:32",
+  "checked": "2026-11-30T09:16:30",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2922,7 +2922,7 @@
  "https://pharmeasy.in/molecules/fulvestrant-2203": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:57",
+  "checked": "2026-11-30T09:06:55",
   "found_on": [
    "/cancer/"
   ],
@@ -2931,7 +2931,7 @@
  "https://pharmeasy.in/molecules/gefitinib-224": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:04:58",
+  "checked": "2026-11-30T09:06:56",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -2941,7 +2941,7 @@
  "https://pharmeasy.in/molecules/gemcitabine-944": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:00",
+  "checked": "2026-11-30T09:06:58",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -2953,7 +2953,7 @@
  "https://pharmeasy.in/molecules/goserelin-492474": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:33",
+  "checked": "2026-11-30T09:16:31",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -2962,7 +2962,7 @@
  "https://pharmeasy.in/molecules/goserelin-acetate-10625": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:01",
+  "checked": "2026-11-30T09:13:59",
   "found_on": [
    "/cancer/treatment/",
    "assets/data/drug-more.json"
@@ -2972,7 +2972,7 @@
  "https://pharmeasy.in/molecules/granisetron-1113": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:02",
+  "checked": "2026-11-30T09:06:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -2982,7 +2982,7 @@
  "https://pharmeasy.in/molecules/human-papilloma-virus-vaccine-quadrivalent-2857": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:55",
+  "checked": "2026-11-30T09:13:53",
   "found_on": [
    "/cancer/prevention/hpv/"
   ],
@@ -2991,7 +2991,7 @@
  "https://pharmeasy.in/molecules/hydroxyurea-hydroxycarbamide-3451433": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:03",
+  "checked": "2026-11-30T09:07:01",
   "found_on": [
    "/cancer/"
   ],
@@ -3000,7 +3000,7 @@
  "https://pharmeasy.in/molecules/ibandronic-acid-805": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:04",
+  "checked": "2026-11-30T09:07:02",
   "found_on": [
    "/cancer/"
   ],
@@ -3009,7 +3009,7 @@
  "https://pharmeasy.in/molecules/ibrutinib-3462615": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:06",
+  "checked": "2026-11-30T09:07:04",
   "found_on": [
    "/cancer/"
   ],
@@ -3018,7 +3018,7 @@
  "https://pharmeasy.in/molecules/idarubicin-2015": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:07",
+  "checked": "2026-11-30T09:07:05",
   "found_on": [
    "/cancer/"
   ],
@@ -3027,7 +3027,7 @@
  "https://pharmeasy.in/molecules/ifosfamide-1813": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:09",
+  "checked": "2026-11-30T09:07:06",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3039,7 +3039,7 @@
  "https://pharmeasy.in/molecules/imatinib-7881": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:11",
+  "checked": "2026-11-30T09:07:08",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3049,7 +3049,7 @@
  "https://pharmeasy.in/molecules/imatinib-mesylate-492671": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:35",
+  "checked": "2026-11-30T09:16:34",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3058,7 +3058,7 @@
  "https://pharmeasy.in/molecules/inotuzumab-3994923": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:36",
+  "checked": "2026-11-30T09:16:35",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3067,7 +3067,7 @@
  "https://pharmeasy.in/molecules/interferon-alfa-2b-1092": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:38",
+  "checked": "2026-11-30T09:16:36",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3076,7 +3076,7 @@
  "https://pharmeasy.in/molecules/irinotecan-890": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:12",
+  "checked": "2026-11-30T09:07:09",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3087,7 +3087,7 @@
  "https://pharmeasy.in/molecules/lactulose-480": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:29",
+  "checked": "2026-11-30T09:13:48",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -3096,7 +3096,7 @@
  "https://pharmeasy.in/molecules/lapatinib-5471": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:39",
+  "checked": "2026-11-30T09:16:37",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3105,7 +3105,7 @@
  "https://pharmeasy.in/molecules/lenalidomide-412": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:14",
+  "checked": "2026-11-30T09:07:12",
   "found_on": [
    "/cancer/"
   ],
@@ -3114,7 +3114,7 @@
  "https://pharmeasy.in/molecules/lenvatinib-9114": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:15",
+  "checked": "2026-11-30T09:07:13",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3124,7 +3124,7 @@
  "https://pharmeasy.in/molecules/letrozole-404": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:17",
+  "checked": "2026-11-30T09:07:14",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3134,7 +3134,7 @@
  "https://pharmeasy.in/molecules/leuprolide-leuprorelin-6521": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:18",
+  "checked": "2026-11-30T09:07:15",
   "found_on": [
    "/cancer/"
   ],
@@ -3143,7 +3143,7 @@
  "https://pharmeasy.in/molecules/liposomal-doxorubicin-4820772": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:01",
+  "checked": "2026-11-30T09:15:00",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "assets/data/drug-more.json"
@@ -3153,7 +3153,7 @@
  "https://pharmeasy.in/molecules/lomustine-4836228": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:40",
+  "checked": "2026-11-30T09:16:39",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3162,7 +3162,7 @@
  "https://pharmeasy.in/molecules/loperamide-243": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:31",
+  "checked": "2026-11-30T09:13:48",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -3171,7 +3171,7 @@
  "https://pharmeasy.in/molecules/lorlatinib-3994806": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:42",
+  "checked": "2026-11-30T09:16:40",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3180,7 +3180,7 @@
  "https://pharmeasy.in/molecules/megestrol-2180": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:19",
+  "checked": "2026-11-30T09:07:17",
   "found_on": [
    "/cancer/",
    "/cancer/nutrition/"
@@ -3190,7 +3190,7 @@
  "https://pharmeasy.in/molecules/megestrol-acetate-491352": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:43",
+  "checked": "2026-11-30T09:16:42",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3199,7 +3199,7 @@
  "https://pharmeasy.in/molecules/melphalan-1335": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:21",
+  "checked": "2026-11-30T09:07:18",
   "found_on": [
    "/cancer/"
   ],
@@ -3208,7 +3208,7 @@
  "https://pharmeasy.in/molecules/mercaptopurine-4410": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:23",
+  "checked": "2026-11-30T09:07:20",
   "found_on": [
    "/cancer/"
   ],
@@ -3217,7 +3217,7 @@
  "https://pharmeasy.in/molecules/mesna-1088": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:03",
+  "checked": "2026-11-30T09:14:00",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/",
@@ -3228,7 +3228,7 @@
  "https://pharmeasy.in/molecules/mesna-ifosfamide-1541": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:03",
+  "checked": "2026-11-30T09:15:01",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "assets/data/drug-more.json"
@@ -3238,7 +3238,7 @@
  "https://pharmeasy.in/molecules/methotrexate-13": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:24",
+  "checked": "2026-11-30T09:07:21",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3249,7 +3249,7 @@
  "https://pharmeasy.in/molecules/metoclopramide-451": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:32",
+  "checked": "2026-11-30T09:13:50",
   "found_on": [
    "/cancer/nutrition/"
   ],
@@ -3258,7 +3258,7 @@
  "https://pharmeasy.in/molecules/midostaurin-3917597": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:46",
+  "checked": "2026-11-30T09:16:44",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3267,7 +3267,7 @@
  "https://pharmeasy.in/molecules/mitomycin-974": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:05",
+  "checked": "2026-11-30T09:15:02",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -3276,7 +3276,7 @@
  "https://pharmeasy.in/molecules/mitoxantrone-6756": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:47",
+  "checked": "2026-11-30T09:16:45",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3285,7 +3285,7 @@
  "https://pharmeasy.in/molecules/morphine-2406": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:04",
+  "checked": "2026-11-30T09:14:02",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -3294,7 +3294,7 @@
  "https://pharmeasy.in/molecules/nelarabine-4798217": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:48",
+  "checked": "2026-11-30T09:16:46",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3303,7 +3303,7 @@
  "https://pharmeasy.in/molecules/netupitant-palonosetron-3623580": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:49",
+  "checked": "2026-11-30T09:16:48",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3312,7 +3312,7 @@
  "https://pharmeasy.in/molecules/nilotinib-5186": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:26",
+  "checked": "2026-11-30T09:07:24",
   "found_on": [
    "/cancer/"
   ],
@@ -3321,7 +3321,7 @@
  "https://pharmeasy.in/molecules/nilutamide-4820743": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:51",
+  "checked": "2026-11-30T09:16:50",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3330,7 +3330,7 @@
  "https://pharmeasy.in/molecules/nimotuzumab-5973": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:27",
+  "checked": "2026-11-30T09:07:24",
   "found_on": [
    "/cancer/"
   ],
@@ -3339,7 +3339,7 @@
  "https://pharmeasy.in/molecules/niraparib-4743563": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:52",
+  "checked": "2026-11-30T09:16:51",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3348,7 +3348,7 @@
  "https://pharmeasy.in/molecules/nivolumab-13797": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:28",
+  "checked": "2026-11-30T09:07:26",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3358,7 +3358,7 @@
  "https://pharmeasy.in/molecules/obinutuzumab-2977633": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:54",
+  "checked": "2026-11-30T09:16:52",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3367,7 +3367,7 @@
  "https://pharmeasy.in/molecules/octreotide-7330": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:55",
+  "checked": "2026-11-30T09:16:54",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3376,7 +3376,7 @@
  "https://pharmeasy.in/molecules/olaparib-4005287": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:31",
+  "checked": "2026-11-30T09:07:27",
   "found_on": [
    "/cancer/"
   ],
@@ -3385,7 +3385,7 @@
  "https://pharmeasy.in/molecules/ondansetron-6885": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:32",
+  "checked": "2026-11-30T09:07:29",
   "found_on": [
    "/cancer/",
    "/cancer/nutrition/",
@@ -3398,7 +3398,7 @@
  "https://pharmeasy.in/molecules/osimertinib-2485": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:33",
+  "checked": "2026-11-30T09:07:31",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3408,7 +3408,7 @@
  "https://pharmeasy.in/molecules/oxaliplatin-7396": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:34",
+  "checked": "2026-11-30T09:07:32",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3419,7 +3419,7 @@
  "https://pharmeasy.in/molecules/paclitaxel-7097": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:36",
+  "checked": "2026-11-30T09:07:33",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3431,7 +3431,7 @@
  "https://pharmeasy.in/molecules/paclitaxel-human-albumin-3677870": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:06",
+  "checked": "2026-11-30T09:15:04",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "assets/data/drug-more.json"
@@ -3441,7 +3441,7 @@
  "https://pharmeasy.in/molecules/paclitaxel-nanoparticle-4345247": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:07",
+  "checked": "2026-11-30T09:15:05",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "assets/data/drug-more.json"
@@ -3451,7 +3451,7 @@
  "https://pharmeasy.in/molecules/palbociclib-6707": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:38",
+  "checked": "2026-11-30T09:07:35",
   "found_on": [
    "/cancer/"
   ],
@@ -3460,7 +3460,7 @@
  "https://pharmeasy.in/molecules/palonosetron-2218": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:39",
+  "checked": "2026-11-30T09:07:36",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -3470,7 +3470,7 @@
  "https://pharmeasy.in/molecules/palonosetron-fosnetupitant-4812528": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:57",
+  "checked": "2026-11-30T09:16:56",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3479,7 +3479,7 @@
  "https://pharmeasy.in/molecules/panitumumab-3994963": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:15:59",
+  "checked": "2026-11-30T09:16:57",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3488,7 +3488,7 @@
  "https://pharmeasy.in/molecules/pazopanib-284": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:40",
+  "checked": "2026-11-30T09:07:38",
   "found_on": [
    "/cancer/"
   ],
@@ -3497,7 +3497,7 @@
  "https://pharmeasy.in/molecules/pegfilgrastim-7713": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:43",
+  "checked": "2026-11-30T09:07:39",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3508,7 +3508,7 @@
  "https://pharmeasy.in/molecules/pembrolizumab-491468": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:44",
+  "checked": "2026-11-30T09:07:41",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3519,7 +3519,7 @@
  "https://pharmeasy.in/molecules/pemetrexed-12374": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:45",
+  "checked": "2026-11-30T09:07:42",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3530,24 +3530,25 @@
  "https://pharmeasy.in/molecules/pertuzumab-4341346": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:46",
+  "checked": "2026-11-30T09:07:44",
   "found_on": [
    "/cancer/"
   ],
   "canonical": "https://pharmeasy.in/molecules/pertuzumab-4341346"
  },
  "https://pharmeasy.in/molecules/pertuzumab-trastuzumab-3994853": {
-  "status": 404,
-  "verdict": "dead",
-  "checked": "2026-11-29T08:16:00",
+  "status": 200,
+  "verdict": "ok",
+  "checked": "2026-11-30T09:16:58",
   "found_on": [
    "assets/data/drug-more.json"
-  ]
+  ],
+  "canonical": "https://pharmeasy.in/molecules/pertuzumab-trastuzumab-3994853"
  },
  "https://pharmeasy.in/molecules/plerixafor-5000": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:01",
+  "checked": "2026-11-30T09:17:00",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3556,7 +3557,7 @@
  "https://pharmeasy.in/molecules/pomalidomide-1800": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:48",
+  "checked": "2026-11-30T09:07:45",
   "found_on": [
    "/cancer/"
   ],
@@ -3565,7 +3566,7 @@
  "https://pharmeasy.in/molecules/procarbazine-149": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:03",
+  "checked": "2026-11-30T09:17:02",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3574,7 +3575,7 @@
  "https://pharmeasy.in/molecules/ramucirumab-3994868": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:05",
+  "checked": "2026-11-30T09:17:03",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3583,7 +3584,7 @@
  "https://pharmeasy.in/molecules/rasburicase-1221": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:07",
+  "checked": "2026-11-30T09:17:04",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3592,7 +3593,7 @@
  "https://pharmeasy.in/molecules/regorafenib-2472": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:49",
+  "checked": "2026-11-30T09:07:47",
   "found_on": [
    "/cancer/"
   ],
@@ -3601,7 +3602,7 @@
  "https://pharmeasy.in/molecules/relugolix-4149430": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:08",
+  "checked": "2026-11-30T09:17:06",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3610,7 +3611,7 @@
  "https://pharmeasy.in/molecules/ribociclib-11871": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:51",
+  "checked": "2026-11-30T09:07:48",
   "found_on": [
    "/cancer/"
   ],
@@ -3619,7 +3620,7 @@
  "https://pharmeasy.in/molecules/rituximab-79": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:53",
+  "checked": "2026-11-30T09:07:51",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3629,7 +3630,7 @@
  "https://pharmeasy.in/molecules/rucaparib-3647485": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:09",
+  "checked": "2026-11-30T09:17:07",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3638,7 +3639,7 @@
  "https://pharmeasy.in/molecules/ruxolitinib-5145": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:11",
+  "checked": "2026-11-30T09:17:09",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3647,7 +3648,7 @@
  "https://pharmeasy.in/molecules/serplulimab-4798210": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:12",
+  "checked": "2026-11-30T09:17:10",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3656,7 +3657,7 @@
  "https://pharmeasy.in/molecules/sorafenib-3392": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:54",
+  "checked": "2026-11-30T09:07:52",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3666,7 +3667,7 @@
  "https://pharmeasy.in/molecules/sunitinib-3765": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:56",
+  "checked": "2026-11-30T09:07:53",
   "found_on": [
    "/cancer/"
   ],
@@ -3675,7 +3676,7 @@
  "https://pharmeasy.in/molecules/tamoxifen-860": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:58",
+  "checked": "2026-11-30T09:07:55",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3685,7 +3686,7 @@
  "https://pharmeasy.in/molecules/tegafur-uracil-3661": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:09",
+  "checked": "2026-11-30T09:15:07",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "assets/data/drug-more.json"
@@ -3695,7 +3696,7 @@
  "https://pharmeasy.in/molecules/temozolomide-7127": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:05:58",
+  "checked": "2026-11-30T09:07:57",
   "found_on": [
    "/cancer/"
   ],
@@ -3704,7 +3705,7 @@
  "https://pharmeasy.in/molecules/thalidomide-2195": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:00",
+  "checked": "2026-11-30T09:07:58",
   "found_on": [
    "/cancer/"
   ],
@@ -3713,7 +3714,7 @@
  "https://pharmeasy.in/molecules/thiotepa-491644": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:14",
+  "checked": "2026-11-30T09:17:12",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3722,7 +3723,7 @@
  "https://pharmeasy.in/molecules/tioguanine-1437": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:15",
+  "checked": "2026-11-30T09:17:14",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3731,7 +3732,7 @@
  "https://pharmeasy.in/molecules/tipiracil-trifluridine-4820751": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:17",
+  "checked": "2026-11-30T09:17:15",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3740,7 +3741,7 @@
  "https://pharmeasy.in/molecules/topotecan-3292": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:02",
+  "checked": "2026-11-30T09:07:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3752,7 +3753,7 @@
  "https://pharmeasy.in/molecules/tramadol-7259": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:05",
+  "checked": "2026-11-30T09:14:04",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -3761,7 +3762,7 @@
  "https://pharmeasy.in/molecules/trastuzumab-272": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:03",
+  "checked": "2026-11-30T09:08:01",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3771,7 +3772,7 @@
  "https://pharmeasy.in/molecules/trastuzumab-emtansine-4339494": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:19",
+  "checked": "2026-11-30T09:17:16",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3780,7 +3781,7 @@
  "https://pharmeasy.in/molecules/treosulfan-4836351": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:19",
+  "checked": "2026-11-30T09:17:18",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3789,7 +3790,7 @@
  "https://pharmeasy.in/molecules/triptorelin-4248": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:21",
+  "checked": "2026-11-30T09:17:20",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3798,7 +3799,7 @@
  "https://pharmeasy.in/molecules/tucatinib-4798207": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:23",
+  "checked": "2026-11-30T09:17:21",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3807,7 +3808,7 @@
  "https://pharmeasy.in/molecules/venetoclax-3532027": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:25",
+  "checked": "2026-11-30T09:17:22",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3816,7 +3817,7 @@
  "https://pharmeasy.in/molecules/vinblastine-4518": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:04",
+  "checked": "2026-11-30T09:08:03",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3827,7 +3828,7 @@
  "https://pharmeasy.in/molecules/vincristine-774": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:06",
+  "checked": "2026-11-30T09:08:04",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3838,7 +3839,7 @@
  "https://pharmeasy.in/molecules/vinorelbine-1272": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:07",
+  "checked": "2026-11-30T09:08:06",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3849,7 +3850,7 @@
  "https://pharmeasy.in/molecules/zanubrutinib-4743593": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:26",
+  "checked": "2026-11-30T09:17:24",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3858,7 +3859,7 @@
  "https://pharmeasy.in/molecules/zoledronic-acid-215": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:27",
+  "checked": "2026-11-30T09:17:26",
   "found_on": [
    "assets/data/drug-more.json"
   ],
@@ -3867,7 +3868,7 @@
  "https://pharmeasy.in/molecules/zoledronic-acid-zoledronate-3462342": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:09",
+  "checked": "2026-11-30T09:08:07",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3922,7 +3923,7 @@
  "https://pharmeasy.in/online-medicine-order/101137": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:10",
+  "checked": "2026-11-30T09:08:08",
   "found_on": [
    "/cancer/"
   ],
@@ -3931,7 +3932,7 @@
  "https://pharmeasy.in/online-medicine-order/101218": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:12",
+  "checked": "2026-11-30T09:08:09",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3943,7 +3944,7 @@
  "https://pharmeasy.in/online-medicine-order/104741": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:13",
+  "checked": "2026-11-30T09:08:11",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -3954,7 +3955,7 @@
  "https://pharmeasy.in/online-medicine-order/11353": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:14",
+  "checked": "2026-11-30T09:08:13",
   "found_on": [
    "/cancer/"
   ],
@@ -3964,7 +3965,7 @@
  "https://pharmeasy.in/online-medicine-order/114594": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:16",
+  "checked": "2026-11-30T09:08:14",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -3974,7 +3975,7 @@
  "https://pharmeasy.in/online-medicine-order/114600": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:17",
+  "checked": "2026-11-30T09:08:16",
   "found_on": [
    "/cancer/"
   ],
@@ -3984,7 +3985,7 @@
  "https://pharmeasy.in/online-medicine-order/11717": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:19",
+  "checked": "2026-11-30T09:08:17",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -3994,7 +3995,7 @@
  "https://pharmeasy.in/online-medicine-order/118623": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:21",
+  "checked": "2026-11-30T09:08:18",
   "found_on": [
    "/cancer/"
   ],
@@ -4003,7 +4004,7 @@
  "https://pharmeasy.in/online-medicine-order/128322": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:22",
+  "checked": "2026-11-30T09:08:20",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4014,7 +4015,7 @@
  "https://pharmeasy.in/online-medicine-order/128335": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:23",
+  "checked": "2026-11-30T09:08:23",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4027,7 +4028,7 @@
  "https://pharmeasy.in/online-medicine-order/134013": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:07",
+  "checked": "2026-11-30T09:14:05",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4036,7 +4037,7 @@
  "https://pharmeasy.in/online-medicine-order/134639": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:10",
+  "checked": "2026-11-30T09:15:09",
   "found_on": [
    "/cancer/treatment/chemotherapy/",
    "/cancer/types/cervical-cancer/"
@@ -4047,7 +4048,7 @@
  "https://pharmeasy.in/online-medicine-order/136220": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:25",
+  "checked": "2026-11-30T09:08:24",
   "found_on": [
    "/cancer/"
   ],
@@ -4056,7 +4057,7 @@
  "https://pharmeasy.in/online-medicine-order/136232": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:27",
+  "checked": "2026-11-30T09:08:25",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4067,7 +4068,7 @@
  "https://pharmeasy.in/online-medicine-order/13902": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:28",
+  "checked": "2026-11-30T09:08:26",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4078,7 +4079,7 @@
  "https://pharmeasy.in/online-medicine-order/140975": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:09",
+  "checked": "2026-11-30T09:14:07",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4088,7 +4089,7 @@
  "https://pharmeasy.in/online-medicine-order/14944": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:30",
+  "checked": "2026-11-30T09:08:28",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4099,7 +4100,7 @@
  "https://pharmeasy.in/online-medicine-order/154532": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:31",
+  "checked": "2026-11-30T09:08:30",
   "found_on": [
    "/cancer/"
   ],
@@ -4109,7 +4110,7 @@
  "https://pharmeasy.in/online-medicine-order/155559": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:10",
+  "checked": "2026-11-30T09:14:08",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4118,7 +4119,7 @@
  "https://pharmeasy.in/online-medicine-order/155571": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:33",
+  "checked": "2026-11-30T09:08:31",
   "found_on": [
    "/cancer/"
   ],
@@ -4127,7 +4128,7 @@
  "https://pharmeasy.in/online-medicine-order/15709": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:34",
+  "checked": "2026-11-30T09:08:33",
   "found_on": [
    "/cancer/"
   ],
@@ -4136,7 +4137,7 @@
  "https://pharmeasy.in/online-medicine-order/165552": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:12",
+  "checked": "2026-11-30T09:14:09",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4146,7 +4147,7 @@
  "https://pharmeasy.in/online-medicine-order/165562": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:13",
+  "checked": "2026-11-30T09:14:11",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/",
@@ -4157,7 +4158,7 @@
  "https://pharmeasy.in/online-medicine-order/165567": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:35",
+  "checked": "2026-11-30T09:08:34",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4168,7 +4169,7 @@
  "https://pharmeasy.in/online-medicine-order/165861": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:37",
+  "checked": "2026-11-30T09:08:36",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4181,7 +4182,7 @@
  "https://pharmeasy.in/online-medicine-order/166634": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:38",
+  "checked": "2026-11-30T09:08:37",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4192,7 +4193,7 @@
  "https://pharmeasy.in/online-medicine-order/1691": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:40",
+  "checked": "2026-11-30T09:08:38",
   "found_on": [
    "/cancer/"
   ],
@@ -4201,7 +4202,7 @@
  "https://pharmeasy.in/online-medicine-order/17099": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:11",
+  "checked": "2026-11-30T09:15:10",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4211,7 +4212,7 @@
  "https://pharmeasy.in/online-medicine-order/177640": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:13",
+  "checked": "2026-11-30T09:15:13",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4221,7 +4222,7 @@
  "https://pharmeasy.in/online-medicine-order/178576": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:41",
+  "checked": "2026-11-30T09:08:41",
   "found_on": [
    "/cancer/"
   ],
@@ -4231,7 +4232,7 @@
  "https://pharmeasy.in/online-medicine-order/182149": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:43",
+  "checked": "2026-11-30T09:08:42",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4243,7 +4244,7 @@
  "https://pharmeasy.in/online-medicine-order/182559": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:44",
+  "checked": "2026-11-30T09:08:43",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -4254,7 +4255,7 @@
  "https://pharmeasy.in/online-medicine-order/182746": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:46",
+  "checked": "2026-11-30T09:08:44",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -4264,7 +4265,7 @@
  "https://pharmeasy.in/online-medicine-order/184406": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:48",
+  "checked": "2026-11-30T09:08:46",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4274,7 +4275,7 @@
  "https://pharmeasy.in/online-medicine-order/184408": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:15",
+  "checked": "2026-11-30T09:14:12",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4284,7 +4285,7 @@
  "https://pharmeasy.in/online-medicine-order/187205": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:49",
+  "checked": "2026-11-30T09:08:47",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4294,7 +4295,7 @@
  "https://pharmeasy.in/online-medicine-order/187229": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:51",
+  "checked": "2026-11-30T09:08:49",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4304,7 +4305,7 @@
  "https://pharmeasy.in/online-medicine-order/192044": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:16",
+  "checked": "2026-11-30T09:14:14",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4313,7 +4314,7 @@
  "https://pharmeasy.in/online-medicine-order/193552": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:53",
+  "checked": "2026-11-30T09:08:50",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4323,7 +4324,7 @@
  "https://pharmeasy.in/online-medicine-order/195122": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:53",
+  "checked": "2026-11-30T09:08:53",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -4334,7 +4335,7 @@
  "https://pharmeasy.in/online-medicine-order/195586": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:55",
+  "checked": "2026-11-30T09:08:54",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4344,7 +4345,7 @@
  "https://pharmeasy.in/online-medicine-order/196587": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:56",
+  "checked": "2026-11-30T09:08:57",
   "found_on": [
    "/cancer/"
   ],
@@ -4354,7 +4355,7 @@
  "https://pharmeasy.in/online-medicine-order/196747": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:14",
+  "checked": "2026-11-30T09:15:13",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4364,7 +4365,7 @@
  "https://pharmeasy.in/online-medicine-order/197935": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:58",
+  "checked": "2026-11-30T09:08:57",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4374,7 +4375,7 @@
  "https://pharmeasy.in/online-medicine-order/198354": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:16",
+  "checked": "2026-11-30T09:15:14",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4383,7 +4384,7 @@
  "https://pharmeasy.in/online-medicine-order/199433": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:06:59",
+  "checked": "2026-11-30T09:08:59",
   "found_on": [
    "/cancer/"
   ],
@@ -4393,7 +4394,7 @@
  "https://pharmeasy.in/online-medicine-order/199544": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:01",
+  "checked": "2026-11-30T09:09:00",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4403,7 +4404,7 @@
  "https://pharmeasy.in/online-medicine-order/200416": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:02",
+  "checked": "2026-11-30T09:09:02",
   "found_on": [
    "/cancer/"
   ],
@@ -4412,7 +4413,7 @@
  "https://pharmeasy.in/online-medicine-order/201633": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:04",
+  "checked": "2026-11-30T09:09:03",
   "found_on": [
    "/cancer/"
   ],
@@ -4421,7 +4422,7 @@
  "https://pharmeasy.in/online-medicine-order/201917": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:05",
+  "checked": "2026-11-30T09:09:05",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4432,7 +4433,7 @@
  "https://pharmeasy.in/online-medicine-order/205126": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:07",
+  "checked": "2026-11-30T09:09:06",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4442,7 +4443,7 @@
  "https://pharmeasy.in/online-medicine-order/205274": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:08",
+  "checked": "2026-11-30T09:09:08",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4453,7 +4454,7 @@
  "https://pharmeasy.in/online-medicine-order/205301": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:10",
+  "checked": "2026-11-30T09:09:09",
   "found_on": [
    "/cancer/"
   ],
@@ -4463,7 +4464,7 @@
  "https://pharmeasy.in/online-medicine-order/205304": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:11",
+  "checked": "2026-11-30T09:09:10",
   "found_on": [
    "/cancer/"
   ],
@@ -4473,7 +4474,7 @@
  "https://pharmeasy.in/online-medicine-order/205895": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:18",
+  "checked": "2026-11-30T09:14:15",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4482,7 +4483,7 @@
  "https://pharmeasy.in/online-medicine-order/207969": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:13",
+  "checked": "2026-11-30T09:09:12",
   "found_on": [
    "/cancer/"
   ],
@@ -4491,7 +4492,7 @@
  "https://pharmeasy.in/online-medicine-order/21440": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:15",
+  "checked": "2026-11-30T09:09:14",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4502,7 +4503,7 @@
  "https://pharmeasy.in/online-medicine-order/215324": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:16",
+  "checked": "2026-11-30T09:09:16",
   "found_on": [
    "/cancer/"
   ],
@@ -4511,7 +4512,7 @@
  "https://pharmeasy.in/online-medicine-order/216401": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:19",
+  "checked": "2026-11-30T09:14:17",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4520,7 +4521,7 @@
  "https://pharmeasy.in/online-medicine-order/217713": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:07:18",
+  "checked": "2026-11-30T09:09:17",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4531,7 +4532,7 @@
  "https://pharmeasy.in/online-medicine-order/226015": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:19",
+  "checked": "2026-11-30T09:09:18",
   "found_on": [
    "/cancer/"
   ],
@@ -4541,7 +4542,7 @@
  "https://pharmeasy.in/online-medicine-order/229842": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:21",
+  "checked": "2026-11-30T09:09:39",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4552,7 +4553,7 @@
  "https://pharmeasy.in/online-medicine-order/230656": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:22",
+  "checked": "2026-11-30T09:09:41",
   "found_on": [
    "/cancer/"
   ],
@@ -4561,7 +4562,7 @@
  "https://pharmeasy.in/online-medicine-order/231636": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:24",
+  "checked": "2026-11-30T09:09:43",
   "found_on": [
    "/cancer/"
   ],
@@ -4570,7 +4571,7 @@
  "https://pharmeasy.in/online-medicine-order/231639": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:25",
+  "checked": "2026-11-30T09:09:44",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4581,7 +4582,7 @@
  "https://pharmeasy.in/online-medicine-order/232630": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:27",
+  "checked": "2026-11-30T09:09:46",
   "found_on": [
    "/cancer/"
   ],
@@ -4590,7 +4591,7 @@
  "https://pharmeasy.in/online-medicine-order/235267": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:21",
+  "checked": "2026-11-30T09:14:18",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4599,7 +4600,7 @@
  "https://pharmeasy.in/online-medicine-order/237262": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:28",
+  "checked": "2026-11-30T09:09:47",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4609,7 +4610,7 @@
  "https://pharmeasy.in/online-medicine-order/23848": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:29",
+  "checked": "2026-11-30T09:09:48",
   "found_on": [
    "/cancer/"
   ],
@@ -4619,7 +4620,7 @@
  "https://pharmeasy.in/online-medicine-order/23860": {
   "status": 404,
   "verdict": "dead",
-  "checked": "2026-11-29T08:08:31",
+  "checked": "2026-11-30T09:09:50",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4628,7 +4629,7 @@
  "https://pharmeasy.in/online-medicine-order/25037": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:33",
+  "checked": "2026-11-30T09:09:51",
   "found_on": [
    "/cancer/"
   ],
@@ -4637,7 +4638,7 @@
  "https://pharmeasy.in/online-medicine-order/25319": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:34",
+  "checked": "2026-11-30T09:09:53",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4647,7 +4648,7 @@
  "https://pharmeasy.in/online-medicine-order/25453": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:37",
+  "checked": "2026-11-30T09:09:55",
   "found_on": [
    "/cancer/"
   ],
@@ -4656,7 +4657,7 @@
  "https://pharmeasy.in/online-medicine-order/25454": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:37",
+  "checked": "2026-11-30T09:09:56",
   "found_on": [
    "/cancer/"
   ],
@@ -4665,7 +4666,7 @@
  "https://pharmeasy.in/online-medicine-order/25610": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:40",
+  "checked": "2026-11-30T09:09:58",
   "found_on": [
    "/cancer/"
   ],
@@ -4674,7 +4675,7 @@
  "https://pharmeasy.in/online-medicine-order/25715": {
   "status": 404,
   "verdict": "dead",
-  "checked": "2026-11-29T08:08:41",
+  "checked": "2026-11-30T09:09:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4683,7 +4684,7 @@
  "https://pharmeasy.in/online-medicine-order/28254": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:43",
+  "checked": "2026-11-30T09:10:02",
   "found_on": [
    "/cancer/"
   ],
@@ -4692,7 +4693,7 @@
  "https://pharmeasy.in/online-medicine-order/28667": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:23",
+  "checked": "2026-11-30T09:14:21",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4701,7 +4702,7 @@
  "https://pharmeasy.in/online-medicine-order/30363": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:24",
+  "checked": "2026-11-30T09:14:22",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4711,7 +4712,7 @@
  "https://pharmeasy.in/online-medicine-order/3045128": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:45",
+  "checked": "2026-11-30T09:10:04",
   "found_on": [
    "/cancer/"
   ],
@@ -4720,7 +4721,7 @@
  "https://pharmeasy.in/online-medicine-order/30892": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:45",
+  "checked": "2026-11-30T09:10:04",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4732,7 +4733,7 @@
  "https://pharmeasy.in/online-medicine-order/31016": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:26",
+  "checked": "2026-11-30T09:14:23",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -4741,7 +4742,7 @@
  "https://pharmeasy.in/online-medicine-order/3101975": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:48",
+  "checked": "2026-11-30T09:10:06",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4752,7 +4753,7 @@
  "https://pharmeasy.in/online-medicine-order/3104643": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:48",
+  "checked": "2026-11-30T09:10:07",
   "found_on": [
    "/cancer/"
   ],
@@ -4762,7 +4763,7 @@
  "https://pharmeasy.in/online-medicine-order/3105993": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:50",
+  "checked": "2026-11-30T09:10:10",
   "found_on": [
    "/cancer/"
   ],
@@ -4771,7 +4772,7 @@
  "https://pharmeasy.in/online-medicine-order/33979": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:52",
+  "checked": "2026-11-30T09:10:11",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4783,7 +4784,7 @@
  "https://pharmeasy.in/online-medicine-order/3441822": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:53",
+  "checked": "2026-11-30T09:10:12",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4793,7 +4794,7 @@
  "https://pharmeasy.in/online-medicine-order/3462610": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:55",
+  "checked": "2026-11-30T09:10:14",
   "found_on": [
    "/cancer/"
   ],
@@ -4802,7 +4803,7 @@
  "https://pharmeasy.in/online-medicine-order/3482587": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:56",
+  "checked": "2026-11-30T09:10:16",
   "found_on": [
    "/cancer/"
   ],
@@ -4811,7 +4812,7 @@
  "https://pharmeasy.in/online-medicine-order/3489025": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:57",
+  "checked": "2026-11-30T09:10:16",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4821,7 +4822,7 @@
  "https://pharmeasy.in/online-medicine-order/35413": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:08:58",
+  "checked": "2026-11-30T09:10:18",
   "found_on": [
    "/cancer/"
   ],
@@ -4831,7 +4832,7 @@
  "https://pharmeasy.in/online-medicine-order/3611424": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:00",
+  "checked": "2026-11-30T09:10:19",
   "found_on": [
    "/cancer/"
   ],
@@ -4841,7 +4842,7 @@
  "https://pharmeasy.in/online-medicine-order/3623823": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:01",
+  "checked": "2026-11-30T09:10:21",
   "found_on": [
    "/cancer/"
   ],
@@ -4851,7 +4852,7 @@
  "https://pharmeasy.in/online-medicine-order/3713299": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:17",
+  "checked": "2026-11-30T09:15:16",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4861,7 +4862,7 @@
  "https://pharmeasy.in/online-medicine-order/3732306": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:03",
+  "checked": "2026-11-30T09:10:22",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4873,7 +4874,7 @@
  "https://pharmeasy.in/online-medicine-order/3734127": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:04",
+  "checked": "2026-11-30T09:10:24",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4883,7 +4884,7 @@
  "https://pharmeasy.in/online-medicine-order/3735578": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:27",
+  "checked": "2026-11-30T09:14:25",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4893,7 +4894,7 @@
  "https://pharmeasy.in/online-medicine-order/3743110": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:29",
+  "checked": "2026-11-30T09:14:26",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/types/cervical-cancer/"
@@ -4903,7 +4904,7 @@
  "https://pharmeasy.in/online-medicine-order/37620": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:06",
+  "checked": "2026-11-30T09:10:25",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -4915,7 +4916,7 @@
  "https://pharmeasy.in/online-medicine-order/37930": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:19",
+  "checked": "2026-11-30T09:15:18",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -4925,7 +4926,7 @@
  "https://pharmeasy.in/online-medicine-order/3822038": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:07",
+  "checked": "2026-11-30T09:10:27",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -4935,7 +4936,7 @@
  "https://pharmeasy.in/online-medicine-order/3867489": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:10",
+  "checked": "2026-11-30T09:10:28",
   "found_on": [
    "/cancer/"
   ],
@@ -4944,7 +4945,7 @@
  "https://pharmeasy.in/online-medicine-order/3875821": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:11",
+  "checked": "2026-11-30T09:10:30",
   "found_on": [
    "/cancer/"
   ],
@@ -4953,7 +4954,7 @@
  "https://pharmeasy.in/online-medicine-order/3899764": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:12",
+  "checked": "2026-11-30T09:10:33",
   "found_on": [
    "/cancer/"
   ],
@@ -4963,7 +4964,7 @@
  "https://pharmeasy.in/online-medicine-order/3899771": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:29",
+  "checked": "2026-11-30T09:14:27",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -4974,7 +4975,7 @@
  "https://pharmeasy.in/online-medicine-order/3900068": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:14",
+  "checked": "2026-11-30T09:10:33",
   "found_on": [
    "/cancer/"
   ],
@@ -4983,7 +4984,7 @@
  "https://pharmeasy.in/online-medicine-order/39069": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:31",
+  "checked": "2026-11-30T09:14:28",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/",
@@ -4995,7 +4996,7 @@
  "https://pharmeasy.in/online-medicine-order/3917431": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:15",
+  "checked": "2026-11-30T09:10:35",
   "found_on": [
    "/cancer/"
   ],
@@ -5004,7 +5005,7 @@
  "https://pharmeasy.in/online-medicine-order/3995137": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:17",
+  "checked": "2026-11-30T09:10:37",
   "found_on": [
    "/cancer/"
   ],
@@ -5013,7 +5014,7 @@
  "https://pharmeasy.in/online-medicine-order/3999204": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:20",
+  "checked": "2026-11-30T09:15:20",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5022,7 +5023,7 @@
  "https://pharmeasy.in/online-medicine-order/4002": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:33",
+  "checked": "2026-11-30T09:14:30",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5031,7 +5032,7 @@
  "https://pharmeasy.in/online-medicine-order/4005285": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:18",
+  "checked": "2026-11-30T09:10:38",
   "found_on": [
    "/cancer/"
   ],
@@ -5040,7 +5041,7 @@
  "https://pharmeasy.in/online-medicine-order/4011": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:35",
+  "checked": "2026-11-30T09:14:32",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5049,7 +5050,7 @@
  "https://pharmeasy.in/online-medicine-order/4012": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:19",
+  "checked": "2026-11-30T09:10:39",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5059,7 +5060,7 @@
  "https://pharmeasy.in/online-medicine-order/40872": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:21",
+  "checked": "2026-11-30T09:10:42",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5071,7 +5072,7 @@
  "https://pharmeasy.in/online-medicine-order/4113763": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:22",
+  "checked": "2026-11-30T09:15:21",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5080,7 +5081,7 @@
  "https://pharmeasy.in/online-medicine-order/4113855": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:22",
+  "checked": "2026-11-30T09:10:42",
   "found_on": [
    "/cancer/"
   ],
@@ -5089,7 +5090,7 @@
  "https://pharmeasy.in/online-medicine-order/4113995": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:35",
+  "checked": "2026-11-30T09:14:33",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/",
@@ -5100,7 +5101,7 @@
  "https://pharmeasy.in/online-medicine-order/4114079": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:24",
+  "checked": "2026-11-30T09:10:44",
   "found_on": [
    "/cancer/"
   ],
@@ -5109,7 +5110,7 @@
  "https://pharmeasy.in/online-medicine-order/4114086": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:37",
+  "checked": "2026-11-30T09:14:34",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5118,7 +5119,7 @@
  "https://pharmeasy.in/online-medicine-order/4114340": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:23",
+  "checked": "2026-11-30T09:15:22",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5127,7 +5128,7 @@
  "https://pharmeasy.in/online-medicine-order/4114508": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:25",
+  "checked": "2026-11-30T09:15:24",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5137,7 +5138,7 @@
  "https://pharmeasy.in/online-medicine-order/4114582": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:25",
+  "checked": "2026-11-30T09:10:45",
   "found_on": [
    "/cancer/"
   ],
@@ -5146,7 +5147,7 @@
  "https://pharmeasy.in/online-medicine-order/4114825": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:27",
+  "checked": "2026-11-30T09:10:47",
   "found_on": [
    "/cancer/"
   ],
@@ -5155,7 +5156,7 @@
  "https://pharmeasy.in/online-medicine-order/4115185": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:29",
+  "checked": "2026-11-30T09:10:48",
   "found_on": [
    "/cancer/"
   ],
@@ -5164,7 +5165,7 @@
  "https://pharmeasy.in/online-medicine-order/4115888": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:30",
+  "checked": "2026-11-30T09:10:51",
   "found_on": [
    "/cancer/"
   ],
@@ -5174,7 +5175,7 @@
  "https://pharmeasy.in/online-medicine-order/4116496": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:31",
+  "checked": "2026-11-30T09:10:53",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5185,7 +5186,7 @@
  "https://pharmeasy.in/online-medicine-order/4116640": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:26",
+  "checked": "2026-11-30T09:15:25",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5194,7 +5195,7 @@
  "https://pharmeasy.in/online-medicine-order/4116922": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:38",
+  "checked": "2026-11-30T09:14:36",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5203,7 +5204,7 @@
  "https://pharmeasy.in/online-medicine-order/4117196": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:33",
+  "checked": "2026-11-30T09:10:53",
   "found_on": [
    "/cancer/"
   ],
@@ -5212,7 +5213,7 @@
  "https://pharmeasy.in/online-medicine-order/4117432": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:54",
+  "checked": "2026-11-30T09:10:54",
   "found_on": [
    "/cancer/"
   ],
@@ -5221,7 +5222,7 @@
  "https://pharmeasy.in/online-medicine-order/4117483": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:56",
+  "checked": "2026-11-30T09:10:56",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5232,7 +5233,7 @@
  "https://pharmeasy.in/online-medicine-order/4117889": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:09:58",
+  "checked": "2026-11-30T09:10:59",
   "found_on": [
    "/cancer/"
   ],
@@ -5241,7 +5242,7 @@
  "https://pharmeasy.in/online-medicine-order/4118123": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:00",
+  "checked": "2026-11-30T09:10:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5252,7 +5253,7 @@
  "https://pharmeasy.in/online-medicine-order/4119051": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:00",
+  "checked": "2026-11-30T09:11:00",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5262,7 +5263,7 @@
  "https://pharmeasy.in/online-medicine-order/4119274": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:02",
+  "checked": "2026-11-30T09:11:03",
   "found_on": [
    "/cancer/"
   ],
@@ -5272,7 +5273,7 @@
  "https://pharmeasy.in/online-medicine-order/4119324": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:03",
+  "checked": "2026-11-30T09:11:24",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5283,7 +5284,7 @@
  "https://pharmeasy.in/online-medicine-order/4119358": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:06",
+  "checked": "2026-11-30T09:11:25",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5293,7 +5294,7 @@
  "https://pharmeasy.in/online-medicine-order/4119652": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:28",
+  "checked": "2026-11-30T09:15:26",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5302,7 +5303,7 @@
  "https://pharmeasy.in/online-medicine-order/4119866": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:08",
+  "checked": "2026-11-30T09:11:27",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5314,7 +5315,7 @@
  "https://pharmeasy.in/online-medicine-order/4119925": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:40",
+  "checked": "2026-11-30T09:14:38",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5323,7 +5324,7 @@
  "https://pharmeasy.in/online-medicine-order/4120803": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:08",
+  "checked": "2026-11-30T09:11:28",
   "found_on": [
    "/cancer/"
   ],
@@ -5332,7 +5333,7 @@
  "https://pharmeasy.in/online-medicine-order/4121837": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:10",
+  "checked": "2026-11-30T09:11:30",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5342,7 +5343,7 @@
  "https://pharmeasy.in/online-medicine-order/4122171": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:11",
+  "checked": "2026-11-30T09:11:31",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/",
@@ -5353,7 +5354,7 @@
  "https://pharmeasy.in/online-medicine-order/4122290": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:29",
+  "checked": "2026-11-30T09:15:28",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5362,7 +5363,7 @@
  "https://pharmeasy.in/online-medicine-order/4122603": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:14",
+  "checked": "2026-11-30T09:11:34",
   "found_on": [
    "/cancer/"
   ],
@@ -5371,7 +5372,7 @@
  "https://pharmeasy.in/online-medicine-order/4122824": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:31",
+  "checked": "2026-11-30T09:15:30",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5380,7 +5381,7 @@
  "https://pharmeasy.in/online-medicine-order/4122968": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:15",
+  "checked": "2026-11-30T09:11:34",
   "found_on": [
    "/cancer/"
   ],
@@ -5389,7 +5390,7 @@
  "https://pharmeasy.in/online-medicine-order/4123163": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:41",
+  "checked": "2026-11-30T09:14:39",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -5398,7 +5399,7 @@
  "https://pharmeasy.in/online-medicine-order/4128405": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:32",
+  "checked": "2026-11-30T09:15:31",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5407,7 +5408,7 @@
  "https://pharmeasy.in/online-medicine-order/4133716": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:16",
+  "checked": "2026-11-30T09:11:35",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5417,7 +5418,7 @@
  "https://pharmeasy.in/online-medicine-order/4199688": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:18",
+  "checked": "2026-11-30T09:11:37",
   "found_on": [
    "/cancer/"
   ],
@@ -5426,7 +5427,7 @@
  "https://pharmeasy.in/online-medicine-order/42761": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:19",
+  "checked": "2026-11-30T09:11:38",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5436,7 +5437,7 @@
  "https://pharmeasy.in/online-medicine-order/42876": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:20",
+  "checked": "2026-11-30T09:11:41",
   "found_on": [
    "/cancer/"
   ],
@@ -5446,7 +5447,7 @@
  "https://pharmeasy.in/online-medicine-order/42888": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:22",
+  "checked": "2026-11-30T09:11:41",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5457,7 +5458,7 @@
  "https://pharmeasy.in/online-medicine-order/4375504": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:23",
+  "checked": "2026-11-30T09:11:43",
   "found_on": [
    "/cancer/"
   ],
@@ -5466,7 +5467,7 @@
  "https://pharmeasy.in/online-medicine-order/45455": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:25",
+  "checked": "2026-11-30T09:11:44",
   "found_on": [
    "/cancer/"
   ],
@@ -5475,7 +5476,7 @@
  "https://pharmeasy.in/online-medicine-order/45494": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:26",
+  "checked": "2026-11-30T09:11:46",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5487,7 +5488,7 @@
  "https://pharmeasy.in/online-medicine-order/4577": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:30",
+  "checked": "2026-11-30T09:11:48",
   "found_on": [
    "/cancer/"
   ],
@@ -5496,7 +5497,7 @@
  "https://pharmeasy.in/online-medicine-order/47616": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:30",
+  "checked": "2026-11-30T09:11:49",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5507,7 +5508,7 @@
  "https://pharmeasy.in/online-medicine-order/47752": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:31",
+  "checked": "2026-11-30T09:11:50",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5518,7 +5519,7 @@
  "https://pharmeasy.in/online-medicine-order/4798248": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:33",
+  "checked": "2026-11-30T09:11:52",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5529,7 +5530,7 @@
  "https://pharmeasy.in/online-medicine-order/4798265": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:34",
+  "checked": "2026-11-30T09:11:53",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5540,7 +5541,7 @@
  "https://pharmeasy.in/online-medicine-order/4819243": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:36",
+  "checked": "2026-11-30T09:11:55",
   "found_on": [
    "/cancer/"
   ],
@@ -5549,7 +5550,7 @@
  "https://pharmeasy.in/online-medicine-order/4819745": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:34",
+  "checked": "2026-11-30T09:15:33",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5558,7 +5559,7 @@
  "https://pharmeasy.in/online-medicine-order/4819794": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:38",
+  "checked": "2026-11-30T09:11:57",
   "found_on": [
    "/cancer/"
   ],
@@ -5567,7 +5568,7 @@
  "https://pharmeasy.in/online-medicine-order/4827801": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:35",
+  "checked": "2026-11-30T09:15:35",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5576,7 +5577,7 @@
  "https://pharmeasy.in/online-medicine-order/4827821": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:39",
+  "checked": "2026-11-30T09:11:58",
   "found_on": [
    "/cancer/"
   ],
@@ -5585,7 +5586,7 @@
  "https://pharmeasy.in/online-medicine-order/4827822": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:41",
+  "checked": "2026-11-30T09:12:00",
   "found_on": [
    "/cancer/"
   ],
@@ -5594,7 +5595,7 @@
  "https://pharmeasy.in/online-medicine-order/4827913": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:43",
+  "checked": "2026-11-30T09:14:40",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -5604,7 +5605,7 @@
  "https://pharmeasy.in/online-medicine-order/4828084": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:42",
+  "checked": "2026-11-30T09:12:01",
   "found_on": [
    "/cancer/"
   ],
@@ -5613,7 +5614,7 @@
  "https://pharmeasy.in/online-medicine-order/4828089": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:44",
+  "checked": "2026-11-30T09:12:03",
   "found_on": [
    "/cancer/"
   ],
@@ -5622,7 +5623,7 @@
  "https://pharmeasy.in/online-medicine-order/4828101": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:46",
+  "checked": "2026-11-30T09:12:05",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5632,7 +5633,7 @@
  "https://pharmeasy.in/online-medicine-order/499871": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:47",
+  "checked": "2026-11-30T09:12:05",
   "found_on": [
    "/cancer/"
   ],
@@ -5642,7 +5643,7 @@
  "https://pharmeasy.in/online-medicine-order/50366": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:37",
+  "checked": "2026-11-30T09:15:35",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5651,7 +5652,7 @@
  "https://pharmeasy.in/online-medicine-order/528222": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:48",
+  "checked": "2026-11-30T09:12:07",
   "found_on": [
    "/cancer/"
   ],
@@ -5660,7 +5661,7 @@
  "https://pharmeasy.in/online-medicine-order/54137": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:39",
+  "checked": "2026-11-30T09:15:37",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5669,7 +5670,7 @@
  "https://pharmeasy.in/online-medicine-order/54139": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:40",
+  "checked": "2026-11-30T09:15:39",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5678,7 +5679,7 @@
  "https://pharmeasy.in/online-medicine-order/5462": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:50",
+  "checked": "2026-11-30T09:12:08",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5690,7 +5691,7 @@
  "https://pharmeasy.in/online-medicine-order/56510": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:42",
+  "checked": "2026-11-30T09:15:40",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -5699,7 +5700,7 @@
  "https://pharmeasy.in/online-medicine-order/56512": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:44",
+  "checked": "2026-11-30T09:14:42",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -5710,7 +5711,7 @@
  "https://pharmeasy.in/online-medicine-order/56519": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:51",
+  "checked": "2026-11-30T09:12:10",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5721,7 +5722,7 @@
  "https://pharmeasy.in/online-medicine-order/56999": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:53",
+  "checked": "2026-11-30T09:12:11",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5733,7 +5734,7 @@
  "https://pharmeasy.in/online-medicine-order/57927": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:46",
+  "checked": "2026-11-30T09:14:44",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -5743,7 +5744,7 @@
  "https://pharmeasy.in/online-medicine-order/58783": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:54",
+  "checked": "2026-11-30T09:12:13",
   "found_on": [
    "/cancer/"
   ],
@@ -5753,7 +5754,7 @@
  "https://pharmeasy.in/online-medicine-order/5896": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:56",
+  "checked": "2026-11-30T09:12:14",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/",
@@ -5765,7 +5766,7 @@
  "https://pharmeasy.in/online-medicine-order/64092": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:57",
+  "checked": "2026-11-30T09:12:16",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5776,7 +5777,7 @@
  "https://pharmeasy.in/online-medicine-order/64885": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:10:59",
+  "checked": "2026-11-30T09:12:17",
   "found_on": [
    "/cancer/"
   ],
@@ -5786,7 +5787,7 @@
  "https://pharmeasy.in/online-medicine-order/6594": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:00",
+  "checked": "2026-11-30T09:12:19",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5797,7 +5798,7 @@
  "https://pharmeasy.in/online-medicine-order/67977": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:02",
+  "checked": "2026-11-30T09:12:20",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5807,7 +5808,7 @@
  "https://pharmeasy.in/online-medicine-order/68118": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:23",
+  "checked": "2026-11-30T09:12:22",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5818,7 +5819,7 @@
  "https://pharmeasy.in/online-medicine-order/68343": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:25",
+  "checked": "2026-11-30T09:12:23",
   "found_on": [
    "/cancer/"
   ],
@@ -5827,7 +5828,7 @@
  "https://pharmeasy.in/online-medicine-order/68605": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:26",
+  "checked": "2026-11-30T09:12:25",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/",
@@ -5839,7 +5840,7 @@
  "https://pharmeasy.in/online-medicine-order/68703": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:28",
+  "checked": "2026-11-30T09:12:26",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5850,7 +5851,7 @@
  "https://pharmeasy.in/online-medicine-order/69191": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:29",
+  "checked": "2026-11-30T09:12:29",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5862,7 +5863,7 @@
  "https://pharmeasy.in/online-medicine-order/69377": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:32",
+  "checked": "2026-11-30T09:12:30",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5873,7 +5874,7 @@
  "https://pharmeasy.in/online-medicine-order/69379": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:33",
+  "checked": "2026-11-30T09:12:31",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5885,7 +5886,7 @@
  "https://pharmeasy.in/online-medicine-order/69826": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:34",
+  "checked": "2026-11-30T09:12:32",
   "found_on": [
    "/cancer/"
   ],
@@ -5894,7 +5895,7 @@
  "https://pharmeasy.in/online-medicine-order/70195": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:35",
+  "checked": "2026-11-30T09:12:54",
   "found_on": [
    "/cancer/"
   ],
@@ -5904,7 +5905,7 @@
  "https://pharmeasy.in/online-medicine-order/70287": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:37",
+  "checked": "2026-11-30T09:12:56",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -5914,7 +5915,7 @@
  "https://pharmeasy.in/online-medicine-order/70712": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:38",
+  "checked": "2026-11-30T09:12:57",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5925,7 +5926,7 @@
  "https://pharmeasy.in/online-medicine-order/70726": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:47",
+  "checked": "2026-11-30T09:14:45",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -5936,7 +5937,7 @@
  "https://pharmeasy.in/online-medicine-order/70750": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:40",
+  "checked": "2026-11-30T09:12:59",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5946,7 +5947,7 @@
  "https://pharmeasy.in/online-medicine-order/72591": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:41",
+  "checked": "2026-11-30T09:13:00",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -5957,7 +5958,7 @@
  "https://pharmeasy.in/online-medicine-order/72961": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:43",
+  "checked": "2026-11-30T09:13:01",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5968,7 +5969,7 @@
  "https://pharmeasy.in/online-medicine-order/74759": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:49",
+  "checked": "2026-11-30T09:14:46",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -5978,7 +5979,7 @@
  "https://pharmeasy.in/online-medicine-order/74801": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:44",
+  "checked": "2026-11-30T09:13:03",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -5990,7 +5991,7 @@
  "https://pharmeasy.in/online-medicine-order/75033": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:46",
+  "checked": "2026-11-30T09:13:04",
   "found_on": [
    "/cancer/"
   ],
@@ -6000,7 +6001,7 @@
  "https://pharmeasy.in/online-medicine-order/75882": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:47",
+  "checked": "2026-11-30T09:13:06",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6011,7 +6012,7 @@
  "https://pharmeasy.in/online-medicine-order/76403": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:49",
+  "checked": "2026-11-30T09:13:07",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6022,7 +6023,7 @@
  "https://pharmeasy.in/online-medicine-order/77111": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:51",
+  "checked": "2026-11-30T09:13:09",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6034,7 +6035,7 @@
  "https://pharmeasy.in/online-medicine-order/78742": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:52",
+  "checked": "2026-11-30T09:13:11",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6046,7 +6047,7 @@
  "https://pharmeasy.in/online-medicine-order/80653": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:51",
+  "checked": "2026-11-30T09:14:48",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -6056,7 +6057,7 @@
  "https://pharmeasy.in/online-medicine-order/81197": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:14:43",
+  "checked": "2026-11-30T09:15:41",
   "found_on": [
    "/cancer/treatment/chemotherapy/"
   ],
@@ -6065,7 +6066,7 @@
  "https://pharmeasy.in/online-medicine-order/81662": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:52",
+  "checked": "2026-11-30T09:14:50",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -6075,7 +6076,7 @@
  "https://pharmeasy.in/online-medicine-order/8277": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:55",
+  "checked": "2026-11-30T09:14:52",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -6084,7 +6085,7 @@
  "https://pharmeasy.in/online-medicine-order/83763": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:53",
+  "checked": "2026-11-30T09:13:12",
   "found_on": [
    "/cancer/"
   ],
@@ -6093,7 +6094,7 @@
  "https://pharmeasy.in/online-medicine-order/83917": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:55",
+  "checked": "2026-11-30T09:13:14",
   "found_on": [
    "/cancer/"
   ],
@@ -6103,7 +6104,7 @@
  "https://pharmeasy.in/online-medicine-order/83920": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:56",
+  "checked": "2026-11-30T09:13:15",
   "found_on": [
    "/cancer/"
   ],
@@ -6113,7 +6114,7 @@
  "https://pharmeasy.in/online-medicine-order/84628": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:58",
+  "checked": "2026-11-30T09:13:17",
   "found_on": [
    "/cancer/"
   ],
@@ -6123,7 +6124,7 @@
  "https://pharmeasy.in/online-medicine-order/85270": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:11:59",
+  "checked": "2026-11-30T09:13:18",
   "found_on": [
    "/cancer/"
   ],
@@ -6132,7 +6133,7 @@
  "https://pharmeasy.in/online-medicine-order/8544": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:01",
+  "checked": "2026-11-30T09:13:20",
   "found_on": [
    "/cancer/"
   ],
@@ -6142,7 +6143,7 @@
  "https://pharmeasy.in/online-medicine-order/86485": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:02",
+  "checked": "2026-11-30T09:13:21",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/chemotherapy/"
@@ -6153,7 +6154,7 @@
  "https://pharmeasy.in/online-medicine-order/88389": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:04",
+  "checked": "2026-11-30T09:13:23",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6163,7 +6164,7 @@
  "https://pharmeasy.in/online-medicine-order/92253": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:05",
+  "checked": "2026-11-30T09:13:24",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6174,7 +6175,7 @@
  "https://pharmeasy.in/online-medicine-order/92266": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:07",
+  "checked": "2026-11-30T09:13:26",
   "found_on": [
    "/cancer/"
   ],
@@ -6183,7 +6184,7 @@
  "https://pharmeasy.in/online-medicine-order/94372": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:08",
+  "checked": "2026-11-30T09:13:27",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6194,7 +6195,7 @@
  "https://pharmeasy.in/online-medicine-order/96678": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:10",
+  "checked": "2026-11-30T09:13:29",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6204,7 +6205,7 @@
  "https://pharmeasy.in/online-medicine-order/98039": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:13",
+  "checked": "2026-11-30T09:13:30",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6216,7 +6217,7 @@
  "https://pharmeasy.in/online-medicine-order/99481": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:13",
+  "checked": "2026-11-30T09:13:32",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6226,7 +6227,7 @@
  "https://pharmeasy.in/online-medicine-order/99503": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:14",
+  "checked": "2026-11-30T09:13:33",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6236,7 +6237,7 @@
  "https://pharmeasy.in/online-medicine-order/99513": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:16",
+  "checked": "2026-11-30T09:13:35",
   "found_on": [
    "/cancer/"
   ],
@@ -6246,7 +6247,7 @@
  "https://pharmeasy.in/online-medicine-order/99520": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:17",
+  "checked": "2026-11-30T09:13:37",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/",
@@ -6257,7 +6258,7 @@
  "https://pharmeasy.in/online-medicine-order/99526": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:19",
+  "checked": "2026-11-30T09:13:37",
   "found_on": [
    "/cancer/"
   ],
@@ -6266,7 +6267,7 @@
  "https://pharmeasy.in/online-medicine-order/99553": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:20",
+  "checked": "2026-11-30T09:13:39",
   "found_on": [
    "/cancer/",
    "/cancer/treatment/"
@@ -6276,7 +6277,7 @@
  "https://pharmeasy.in/online-medicine-order/99748": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:56",
+  "checked": "2026-11-30T09:14:54",
   "found_on": [
    "/cancer/treatment/",
    "/cancer/treatment/chemotherapy/"
@@ -6286,7 +6287,7 @@
  "https://pharmeasy.in/online-medicine-order/browse": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:16:28",
+  "checked": "2026-11-30T09:17:27",
   "found_on": [
    "assets/js/pe-shell.js"
   ],
@@ -6295,7 +6296,7 @@
  "https://pharmeasy.in/online-medicine-order/celplat-inj-10ml-128340": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:13:57",
+  "checked": "2026-11-30T09:14:54",
   "found_on": [
    "/cancer/treatment/"
   ],
@@ -6304,7 +6305,7 @@
  "https://pharmeasy.in/online-medicine-order/gardasil-pre-filled-syringe-of-0-5ml-suspension-for-injection-3716666": {
   "status": 200,
   "verdict": "ok",
-  "checked": "2026-11-29T08:12:53",
+  "checked": "2026-11-30T09:13:51",
   "found_on": [
    "/cancer/prevention/",
    "/cancer/prevention/hpv/",
@@ -9335,7 +9336,7 @@
   "canonical": "https://x.com/pharmeasyapp",
   "last_failed": {
    "status": 403,
-   "at": "2026-11-29T08:03:55"
+   "at": "2026-11-30T09:05:53"
   }
  },
  "https://www.wcrf.org/research-policy/evidence-for-our-recommendations/wholegrains-veg-fruit-beans/": {
