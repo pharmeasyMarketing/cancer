@@ -21,6 +21,7 @@ From build/link_status.json (python3 build/check_links.py). Dead = the server an
 - https://pharmeasy.in/cancer/treatment/targeted-therapy/ (404, unlinked): "Targeted therapy"
 - https://pharmeasy.in/cancer/treatment/hormone-therapy/ (404, unlinked): "Hormone therapy"
 - https://pharmeasy.in/online-medicine-order/23860 (404, removed): "Anosam"
+- https://pharmeasy.in/online-medicine-order/1691 (404, removed): "Fineova"
 - https://pharmeasy.in/online-medicine-order/25715 (404, removed): "Sorafenat"
 - https://pharmeasy.in/cancer/cost-and-support/ (404, unlinked): "cost and financial support"
 - https://pharmeasy.in/cancer/living-with/ (404, unlinked): "living with cancer"
